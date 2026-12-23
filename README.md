@@ -5,7 +5,7 @@ Can world news predict where scientists set the Doomsday Clock?
 This project builds a daily risk index from 47 years of world news (the GDELT Event Database, 1979–2026) and tests how closely it tracks the Bulletin of the Atomic Scientists' Doomsday Clock. It started as a DS 210 research project by Ethan Rai and Matthew Kusunoki and was extended into version 2.
 
 **Live site:** `index.html` (served with GitHub Pages)
-`https://<your-username>.github.io/doomsday-risk-index/`
+`https://mattkusu1.github.io/doomsday-risk-index/`
 ## Results (version 2)
 
 Each model predicts the same 18 Clock announcements (2002–2026), using only the years before each one.
