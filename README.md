@@ -4,7 +4,7 @@ Can world news predict where scientists set the Doomsday Clock?
 
 This project builds a daily risk index from 47 years of world news (the GDELT Event Database, 1979–2026) and tests how closely it tracks the Bulletin of the Atomic Scientists' Doomsday Clock. It started as a DS 210 research project by Ethan Rai and Matthew Kusunoki and was extended into version 2.
 
-**Live site:** `index.html` (served with GitHub Pages)
+**Live site:** `index.html` (served with GitHub Pages) `https://mattkusu1.github.io/Doomsday-Risk-Index/`
 
 ## Results (version 2)
 
@@ -44,12 +44,6 @@ The sound button plays music that blends by Clock setting: the peaceful track at
 - `audio/peaceful.mp3`: "Calm Track" by pmiller, https://opengameart.org/content/calm-track
 - `audio/middle.mp3`: "Contemplation" by Joth, https://opengameart.org/node/85636
 - `audio/danger.mp3`: "Post Apocalyptic Wastelands" by Juhani Junkala, https://opengameart.org/content/horror-atmosphere
-
-## Publish with GitHub Pages
-1. Create a new public repository on GitHub, e.g. `doomsday-risk-index`.
-2. Upload everything in this folder (keep the folder structure).
-3. In the repository: **Settings → Pages → Build and deployment → Source: Deploy from a branch**, branch `main`, folder `/ (root)`, then **Save**.
-4. After a minute the site is live at `https://<your-username>.github.io/doomsday-risk-index/`.
 
 ## Sources
 - Bulletin of the Atomic Scientists, "The Doomsday Clock through time," https://thebulletin.org/doomsday-clock/timeline/
